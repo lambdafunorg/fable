@@ -19,6 +19,7 @@ cog = ">= 2.0.3 and < 3.0.0"
 glailglind = ">= 2.0.0 and < 3.0.0"
 shellout = ">= 1.7.0 and < 2.0.0"
 simplifile = ">= 2.2.1 and < 3.0.0"
+lustre_dev_tools = ">= 2.3.4 and < 3.0.0"
 
 [tailwind]
 args = [
